@@ -1,5 +1,5 @@
 # LLM Wiki Index
-*Last updated: 2026-11-15*
+*Last updated: 2026-12-06*
 
 ## Academia
 
